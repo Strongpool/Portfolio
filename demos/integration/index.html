@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Integration</title>
+    <link rel="stylesheet" href="style/css/style.css">
+    <script type="module" src="script/js/script.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <img id="logo" src="style/pic/logo/logoMain.png">
+        <button class="burger-menu-button" id="burger-menu-button"></button>
+    </header>
+    <section class="burger-menu">
+        <input type="button" value="X" id="burger-close">
+        <nav id="burger-content">
+            <a href="#where">Где и куда</a>
+            <a href="#what">Что у нас</a>
+            <a href="#about">О нас</a>
+            <a href="#process">Наш процесс</a>
+            <span>
+                <button class="order-btn">Подобрать!</button>
+            </span>
+        </nav>
+    </section>
+    <form class="order-submit-modal order-form" id="order-submit-form">
+        <span>
+            <button type="button" id="close-order-submit-btn">X</button>
+        </span>
+        <h2>Оставьте заявку и мы свяжемся с вами в ближайшее время!</h2>
+        <input type="text" name="name" placeholder="Имя" required>
+        <div class="contact-methods">
+            <button type="button" data-contact="email" class="current">Email</button>
+            <button type="button" data-contact="phone">Телефон</button>
+            <button type="button" data-contact="telegram">Telegram</button>
+        </div>
+        <input type="email" name="email" data-field="email" placeholder="Email" required>
+        <input type="tel" name="phone" data-field="phone" placeholder="Телефон" hidden>
+        <input type="text" name="telegram" data-field="telegram" placeholder="Имя пользователя или номер" hidden>
+        <textarea name="message" placeholder="Пожелания и подробности заказа"></textarea>
+        <input type="submit" class="order-submit" value="Вруумить заказ!">
+        <p class="form-status"></p>
+    </form>
+    <div class="overlay" id="overlay"></div>
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-content-accent">
+                    <h1>Лучшие машины Европы по достойной цене</h1>
+                    <p>МЫ подберём подходящий вариант <br>и не бросим ни на каком этапе</p>
+                    <button type="button" class="order-btn">Подобрать!</button>
+                </div>
+                <img class="hero-car" src="style/pic/hero/hero-car.png" alt="">
+                <div class="hero-stats">
+                    <div class="hero-stats__item">
+                        <strong>600+</strong>
+                        <span>довольных клиентов</span>
+                    </div>
+                    <div class="hero-stats__item">
+                        <strong>200+</strong>
+                        <span>авто в год</span>
+                    </div>
+                    <div class="hero-stats__item">
+                        <strong>3+</strong>
+                        <span>года на рынке</span>
+                    </div>
+                    <div class="hero-stats__item">
+                        <strong>1–1,5</strong>
+                        <span>мес. доставка</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section geography" id="where">
+            <h2>Где и куда</h2>
+            <p>Работаем с рынками Европы — подберём под бюджет и задачи</p>
+            <div class="geography-carousel">
+                <ul>
+                    <li>
+                        <img src="style/pic/hero/hero-slide-1.svg" alt="">
+                        <div class="geography-carousel__meta">
+                            <span class="geography-carousel__country">Германия</span>
+                            <span class="geography-carousel__brands">BMW · Mercedes · VW</span>
+                        </div>
+                    </li>
+                    <li>
+                        <img src="style/pic/hero/hero-slide-2.svg" alt="">
+                        <div class="geography-carousel__meta">
+                            <span class="geography-carousel__country">Франция</span>
+                            <span class="geography-carousel__brands">Renault · Peugeot · Citroën</span>
+                        </div>
+                    </li>
+                    <li>
+                        <img src="style/pic/hero/hero-slide-3.svg" alt="">
+                        <div class="geography-carousel__meta">
+                            <span class="geography-carousel__country">Италия</span>
+                            <span class="geography-carousel__brands">Fiat · Alfa Romeo · Ferrari</span>
+                        </div>
+                    </li>
+                    <li>
+                        <img src="style/pic/hero/hero-slide-4.svg" alt="">
+                        <div class="geography-carousel__meta">
+                            <span class="geography-carousel__country">Испания</span>
+                            <span class="geography-carousel__brands">SEAT · Cupra</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section offers" id="what">
+            <h2>Что у нас</h2>
+            <p>Не витрина склада — подбор под ваш запрос с европейских площадок</p>
+            <ul class="offers-list">
+                <li>
+                    <h3>Подбор под бюджет</h3>
+                    <p>Считаем итоговую стоимость заранее: авто, логистика, оформление</p>
+                </li>
+                <li>
+                    <h3>Проверка до выкупа</h3>
+                    <p>История, состояние, фото и видео — согласуем, потом двигаемся дальше</p>
+                </li>
+                <li>
+                    <h3>Сопровождение до ключей</h3>
+                    <p>От заявки до получения авто и страховки — без пропаж на полпути</p>
+                </li>
+            </ul>
+        </section>
+
+        <section class="section about" id="about">
+            <h2>О нас</h2>
+            <p>Integration — команда, которая закрывает рутину импорта за вас</p>
+            <ul class="about-list">
+                <li>
+                    <h3>Прозрачный расчёт</h3>
+                    <p>Понятная смета без сюрпризов в конце пути</p>
+                </li>
+                <li>
+                    <h3>Фиксируем договорённости</h3>
+                    <p>Этапы, сроки и стоимость согласуем до старта работ</p>
+                </li>
+                <li>
+                    <h3>Связь на всём маршруте</h3>
+                    <p>Держим в курсе статуса: подбор, выкуп, доставка, выдача</p>
+                </li>
+                <li>
+                    <h3>Документы и страхование</h3>
+                    <p>Помогаем довести авто до постановки на учёт и полиса</p>
+                </li>
+            </ul>
+        </section>
+
+        <section class="section process" id="process">
+            <h2>Наш процесс</h2>
+            <p>Четыре шага — от заявки до ключей</p>
+            <ol class="process-list">
+                <li>
+                    <span class="process-list__num">1</span>
+                    <h3>Заявка</h3>
+                    <p>Обсуждаем бюджет, задачи и предпочтения по рынку</p>
+                </li>
+                <li>
+                    <span class="process-list__num">2</span>
+                    <h3>Подбор и проверка</h3>
+                    <p>Находим варианты, проверяем и присылаем вам на согласование</p>
+                </li>
+                <li>
+                    <span class="process-list__num">3</span>
+                    <h3>Выкуп и доставка</h3>
+                    <p>Выкупаем после вашего «ок» и везём с контролем логистики</p>
+                </li>
+                <li>
+                    <span class="process-list__num">4</span>
+                    <h3>Выдача и страховка</h3>
+                    <p>Передаём авто и помогаем закрыть документы и полис</p>
+                </li>
+            </ol>
+        </section>
+
+        <section class="section cta-block" id="order">
+            <h2>Готовы подобрать авто?</h2>
+            <p>
+                Оставьте контакты — перезвоним, уточним бюджет и пожелания,
+                предложим варианты с европейских площадок и проведём до ключей со страховкой.
+                Без обязательств на первом шаге: сначала разговор, потом решение.
+            </p>
+            <p>
+                Обычно хватает короткого созвона, чтобы понять рынок, сроки и вилку по цене.
+                Дальше — прозрачный расчёт и согласование каждого этапа.
+            </p>
+            <form class="order-form" id="page-order-form">
+                <input type="text" name="name" placeholder="Имя" required>
+                <div class="contact-methods">
+                    <button type="button" data-contact="email" class="current">Email</button>
+                    <button type="button" data-contact="phone">Телефон</button>
+                    <button type="button" data-contact="telegram">Telegram</button>
+                </div>
+                <input type="email" name="email" data-field="email" placeholder="Email" required>
+                <input type="tel" name="phone" data-field="phone" placeholder="Телефон" hidden>
+                <input type="text" name="telegram" data-field="telegram" placeholder="Имя пользователя или номер" hidden>
+                <textarea name="message" placeholder="Пожелания и подробности заказа"></textarea>
+                <input type="submit" class="order-submit" value="Вруумить заказ!">
+                <p class="form-status"></p>
+            </form>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="footer__inner">
+            <strong class="footer__brand">Integration</strong>
+            <p>Подбор авто из Европы с сопровождением до ключей</p>
+            <ul class="footer__contacts">
+                <li><a href="tel:+70000000000">+7 (000) 000-00-00</a></li>
+                <li><a href="https://t.me/" target="_blank" rel="noopener noreferrer">Telegram</a></li>
+                <li>Ежедневно 10:00–19:00</li>
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>

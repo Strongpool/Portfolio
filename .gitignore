@@ -1,0 +1,18 @@
+video
+admin/
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# design & study artifacts (stay local)
+*.psd
+*.xmp
+*.docx
+**/ТЗ/
+**/tz/
+**/TZ/
+demos/**/style/psd/
+demos/**/.vscode/

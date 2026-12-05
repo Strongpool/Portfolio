@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Авторизация</title>
+    <link rel="stylesheet" href="style/css/main.css">
+    <script src="script/js/storage.js" defer></script>
+    <script src="script/js/main.js" defer></script>
+</head>
+<body>
+    <main>
+        <section class="btn-tap" aria-label="Стартовый экран">
+            <h1>Тыкни на меня</h1>
+            <button class="btn-magic" type="button">Тут</button>
+        </section>
+
+        <section class="user-info" aria-label="Профиль">
+            <div class="user-content">
+                <h2>Добро пожаловать, </h2>
+                <button class="logout-btn" type="button">Выйти</button>
+            </div>
+
+            <button class="delete-btn" type="button">Удалить аккаунт</button>
+
+            <aside class="admin-panel" aria-label="Панель администратора">
+                <h2>Панель администратора</h2>
+                <p>Управление пользователями. Сначала список, потом действие.</p>
+                <button class="admin-action-btn" type="button">Права администратора</button>
+            </aside>
+        </section>
+    </main>
+
+    <div class="auth-overlay" role="dialog" aria-modal="true" aria-label="Вход и регистрация">
+        <div class="auth-container">
+            <div class="auth-tabs">
+                <button class="tab-btn active" type="button" data-tab="login">Войти</button>
+                <button class="tab-btn" type="button" data-tab="register">Регистрация</button>
+            </div>
+
+            <form id="login-form" class="auth-form active">
+                <h2>Вход</h2>
+                <input type="email" placeholder="Почта" autocomplete="email">
+                <input type="password" placeholder="Пароль" autocomplete="current-password">
+                <p class="error-message"></p>
+                <button type="submit">Войти</button>
+            </form>
+
+            <form id="register-form" class="auth-form">
+                <h2>Регистрация</h2>
+                <input type="text" id="login" placeholder="Логин" autocomplete="username">
+                <input type="email" placeholder="Почта" autocomplete="email">
+                <input type="password" id="password" placeholder="Придумайте пароль" autocomplete="new-password">
+                <input type="password" id="retry-password" placeholder="Повторите пароль" autocomplete="new-password">
+                <p class="error-message"></p>
+                <button type="submit">Регистрация</button>
+            </form>
+
+            <button class="auth-close" type="button">Не хочу аккаунт</button>
+        </div>
+    </div>
+
+    <div class="delete-overlay" role="dialog" aria-modal="true" aria-label="Удаление аккаунта">
+        <div class="delete-container">
+            <h3>Удалить аккаунт</h3>
+            <p>Это действие необратимо. Все данные будут потеряны.</p>
+            <div class="delete-buttons">
+                <button class="confirm-delete" type="button">Да, удалить</button>
+                <button class="cancel-delete" type="button">Отмена</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="admin-action-overlay" role="dialog" aria-modal="true" aria-label="Действия администратора">
+        <div class="admin-actions">
+            <div class="mini-admin-action">
+                <h3>Пользователи</h3>
+                <button class="users-list-btn" type="button">Список пользователей</button>
+                <div class="users-list-wrapper">
+                    <div id="users-list" class="users-list"></div>
+                </div>
+                <button class="close-admin-actions" type="button">Закрыть</button>
+            </div>
+            <div class="user-option">
+                <h3>Выберите действие</h3>
+                <button class="change-users-login" type="button">Изменить логин</button>
+                <button class="delete-user-by-admin" type="button">Удалить пользователя</button>
+                <button class="grant-admin" type="button">Выдать админку</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

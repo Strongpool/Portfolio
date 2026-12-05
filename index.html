@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Портфолио — Max</title>
+  <link rel="stylesheet" href="style/css/main.css">
+  <link rel="icon" type="image/x-icon" href="icon.ico">
+  <script src="script/js/content.js" defer></script>
+  <script src="script/js/main.js" defer></script>
+</head>
+<body>
+  <div class="topbar">
+    <button type="button" class="lang-toggle" aria-label="Переключить язык">EN</button>
+  </div>
+
+  <header class="hero">
+    <p class="hero__stamp" data-field="tagline">SUBJECT FILE // CLASSIFIED</p>
+    <img class="hero__portrait" src="style/pic/profile.png" alt="Max">
+    <div class="hero__bio">
+      <h1 class="hero__name" data-field="name">Max</h1>
+      <p class="hero__text" data-field="bio"></p>
+      <button type="button" class="archive-btn" aria-expanded="false" aria-controls="archive-panel">
+        <span data-field="archiveLabel">Архив проектов</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="about">
+      <h2 data-field="aboutTitle">Обо мне</h2>
+      <p data-field="about"></p>
+    </section>
+
+    <section class="section" id="contact">
+      <h2 data-field="contactTitle">Связь</h2>
+      <div class="contact-list">
+        <p><span>Mail:</span> <a data-contact="mail" href="mailto:maximcyposhov5@mail.ru">maximcyposhov5@mail.ru</a></p>
+        <p><span>Telegram:</span> <a data-contact="telegram" href="https://t.me/Strongpool" target="_blank" rel="noopener noreferrer">Strongpool</a></p>
+        <p><span>GitHub:</span> <a data-contact="github" href="https://github.com/Strongpool" target="_blank" rel="noopener noreferrer">Strongpool</a></p>
+      </div>
+    </section>
+  </main>
+
+  <div id="archive-overlay" aria-hidden="true">
+    <aside id="archive-panel" role="dialog" aria-modal="true" aria-labelledby="archive-title">
+      <button type="button" class="archive-close"><span data-field="closeLabel">Закрыть</span></button>
+      <h2 id="archive-title" class="archive-panel__title" data-field="archiveLabel">Архив проектов</h2>
+      <p class="archive-panel__sub" data-field="categoriesLabel">Категории</p>
+      <ul id="archive-categories"></ul>
+    </aside>
+  </div>
+
+  <footer>
+    <p data-field="footer"></p>
+  </footer>
+</body>
+</html>

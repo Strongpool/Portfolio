@@ -1,0 +1,250 @@
+{
+  "site": {
+    "name": "Max",
+    "tagline": {
+      "ru": "SUBJECT FILE // CLASSIFIED",
+      "en": "SUBJECT FILE // CLASSIFIED"
+    },
+    "bio": {
+      "ru": "Всем привет! Я Макс, начинающий веб-разработчик. Здесь можно посмотреть проекты и связаться со мной. Оставил только часть работ — не всё достойно внимания.",
+      "en": "Hi! I'm Max, a junior web developer. Browse my projects and get in touch. I keep only the work worth showing."
+    },
+    "aboutTitle": {
+      "ru": "Обо мне",
+      "en": "About me"
+    },
+    "about": {
+      "ru": "Собираю лендинги и учебные приложения на HTML, CSS и JS. Поднимаю тонкий Node-сервер, отдаю API и рисую списки на клиенте. Живые статические демо — прямо в архиве; проекты с бэкендом — на GitHub.",
+      "en": "I build landings and study apps with HTML, CSS and JS. I spin up a thin Node server, serve an API and render lists on the client. Static demos live in the archive; backend projects are on GitHub."
+    },
+    "contactTitle": {
+      "ru": "Связь",
+      "en": "Contact"
+    },
+    "archiveLabel": {
+      "ru": "Архив проектов",
+      "en": "Project archive"
+    },
+    "closeLabel": {
+      "ru": "Закрыть",
+      "en": "Close"
+    },
+    "categoriesLabel": {
+      "ru": "Категории",
+      "en": "Categories"
+    },
+    "githubLabel": {
+      "ru": "Репозиторий",
+      "en": "Repository"
+    },
+    "previewPending": {
+      "ru": "NO SIGNAL // ПРЕВЬЮ СКОРО",
+      "en": "NO SIGNAL // PREVIEW PENDING"
+    },
+    "galleryEmpty": {
+      "ru": "Галерея пуста",
+      "en": "Gallery empty"
+    },
+    "backLabel": {
+      "ru": "Назад",
+      "en": "Back"
+    },
+    "footer": {
+      "ru": "© 2026 Портфолио Max. Все права защищены.",
+      "en": "© 2026 Max Portfolio. All rights reserved."
+    },
+    "contacts": {
+      "mail": "maximcyposhov5@mail.ru",
+      "telegram": "https://t.me/Strongpool",
+      "telegramLabel": "Strongpool",
+      "github": "https://github.com/Strongpool",
+      "githubLabel": "Strongpool"
+    }
+  },
+  "categories": [
+    {
+      "id": "landing",
+      "title": {
+        "ru": "Лендинг",
+        "en": "Landing"
+      },
+      "intro": {
+        "ru": "Одностраничники: тема, адаптив, простая интерактивность.",
+        "en": "One-pagers: theme toggle, responsive layout, light interactivity."
+      },
+      "order": 1,
+      "projects": [
+        {
+          "id": "darkpulse",
+          "title": {
+            "ru": "DarkPulse",
+            "en": "DarkPulse"
+          },
+          "description": {
+            "ru": "Лендинг с переключением светлой/тёмной темы (CSS variables + localStorage), бургером и модалкой тарифов.",
+            "en": "Landing with light/dark theme (CSS variables + localStorage), burger menu and tariff modal."
+          },
+          "github": "https://github.com/Strongpool/Portfolio/tree/main/demos/darkpulse",
+          "iframe": "demos/darkpulse/index.html",
+          "gallery": []
+        },
+        {
+          "id": "cafe",
+          "title": {
+            "ru": "Cafe",
+            "en": "Cafe"
+          },
+          "description": {
+            "ru": "Лендинг кафе: меню, секции, адаптивная вёрстка.",
+            "en": "Cafe landing: menu, sections, responsive layout."
+          },
+          "github": "https://github.com/Strongpool/Portfolio/tree/main/demos/cafe",
+          "iframe": "demos/cafe/index.html",
+          "gallery": [
+            "assets/gallery/cafe-1.png",
+            "assets/gallery/cafe-2.png"
+          ]
+        },
+        {
+          "id": "integration",
+          "title": {
+            "ru": "Integration",
+            "en": "Integration"
+          },
+          "description": {
+            "ru": "Лендинг с акцентом на визуал и клиентский JS.",
+            "en": "Landing focused on visuals and client-side JS."
+          },
+          "github": "https://github.com/Strongpool/Portfolio/tree/main/demos/integration",
+          "iframe": "demos/integration/index.html",
+          "gallery": [
+            "assets/gallery/integration-1.png",
+            "assets/gallery/integration-2.png",
+            "assets/gallery/integration-3.png"
+          ]
+        },
+        {
+          "id": "smth01",
+          "title": {
+            "ru": "SMTH01",
+            "en": "SMTH01"
+          },
+          "description": {
+            "ru": "Небольшой лендинг-макет на чистом HTML/CSS/JS.",
+            "en": "Small landing mockup in plain HTML/CSS/JS."
+          },
+          "github": "https://github.com/Strongpool/Portfolio/tree/main/demos/smth01",
+          "iframe": "demos/smth01/index.html",
+          "gallery": []
+        }
+      ]
+    },
+    {
+      "id": "catalog",
+      "title": {
+        "ru": "Каталог",
+        "en": "Catalog"
+      },
+      "intro": {
+        "ru": "Списки, поиск, API и работа с данными.",
+        "en": "Lists, search, API and data handling."
+      },
+      "order": 2,
+      "projects": [
+        {
+          "id": "catalog-v1",
+          "title": {
+            "ru": "Каталог (API)",
+            "en": "Catalog (API)"
+          },
+          "description": {
+            "ru": "Учебный каталог: фронт + Express API, карточки, поиск, сортировка. Нужен локальный сервер — смотри репозиторий.",
+            "en": "Study catalog: front + Express API, cards, search, sort. Needs a local server — see the repo."
+          },
+          "github": "https://github.com/Strongpool/Catalog-maket",
+          "iframe": "https://www.youtube.com/embed/HZFa4tOT5Ks",
+          "gallery": [
+            "assets/gallery/catalog-1.png",
+            "assets/gallery/catalog-api-1.png"
+          ]
+        },
+        {
+          "id": "catalog-db",
+          "title": {
+            "ru": "Каталог + SQLite",
+            "en": "Catalog + SQLite"
+          },
+          "description": {
+            "ru": "Эволюция каталога: Express + better-sqlite3, валидация, views. Запуск через Node — код на GitHub.",
+            "en": "Catalog evolution: Express + better-sqlite3, validation, views. Run with Node — code on GitHub."
+          },
+          "github": "https://github.com/Strongpool/Catalog-DB",
+          "iframe": "",
+          "gallery": [
+            "assets/gallery/catalog-db-1.png",
+            "assets/gallery/catalog-db-2.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "auth",
+      "title": {
+        "ru": "Авторизация",
+        "en": "Authorization"
+      },
+      "intro": {
+        "ru": "От макета формы до реального бэкенда с JWT.",
+        "en": "From form mockups to a real JWT backend."
+      },
+      "order": 3,
+      "projects": [
+        {
+          "id": "maket-auth",
+          "title": {
+            "ru": "Макет авторизации",
+            "en": "Auth mockup"
+          },
+          "description": {
+            "ru": "UI входа/регистрации без сервера — вёрстка и состояния формы.",
+            "en": "Sign-in/up UI without a server — layout and form states."
+          },
+          "github": "https://github.com/Strongpool/Portfolio/tree/main/demos/maket-auth",
+          "iframe": "demos/maket-auth/index.html",
+          "gallery": []
+        },
+        {
+          "id": "auth-local",
+          "title": {
+            "ru": "Auth (localStorage)",
+            "en": "Auth (localStorage)"
+          },
+          "description": {
+            "ru": "Клиентская авторизация с хранением в localStorage — учебный шаг до API.",
+            "en": "Client-side auth with localStorage — a step before a real API."
+          },
+          "github": "https://github.com/Strongpool/Portfolio/tree/main/demos/auth-local",
+          "iframe": "demos/auth-local/index.html",
+          "gallery": []
+        },
+        {
+          "id": "authorization",
+          "title": {
+            "ru": "Auth + JWT (сервер)",
+            "en": "Auth + JWT (server)"
+          },
+          "description": {
+            "ru": "Express, bcrypt, JWT: регистрация, вход, выход. Нужен Node — смотри репозиторий.",
+            "en": "Express, bcrypt, JWT: sign-up, sign-in, sign-out. Needs Node — see the repo."
+          },
+          "github": "https://github.com/Strongpool/authorization-maket",
+          "iframe": "https://www.youtube.com/embed/Sy5_spOy39U",
+          "gallery": [
+            "assets/gallery/auth-1.png",
+            "assets/gallery/auth-2.png"
+          ]
+        }
+      ]
+    }
+  ]
+}

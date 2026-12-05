@@ -1,0 +1,347 @@
+:root {
+    --color-bg: rgb(100, 115, 251);
+    --color-bg-page: rgb(24, 28, 78);
+    --color-bg-overlay: rgba(0, 0, 0, 0.55);
+    --color-text: rgb(8, 36, 48);
+    --color-text-on-dark: rgb(230, 244, 255);
+    --color-accent-primary: rgb(101, 179, 253);
+    --color-accent-secondary: rgb(120, 228, 255);
+    --color-hover: rgb(29, 0, 173);
+    --color-danger: #ff6b6b;
+    --color-danger-hover: #ff5252;
+    --radius: 12px;
+    --padding-s: 12px;
+    --padding-l: 28px;
+    --font-size-main: 24px;
+    --font-size-sub: 16px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    min-height: 100%;
+    background: var(--color-bg-page);
+    color: var(--color-text-on-dark);
+    font-family: Arial, sans-serif;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+.auth-overlay,
+.delete-overlay,
+.admin-action-overlay {
+    position: fixed;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    width: 100%;
+    min-height: 100%;
+    padding: 16px;
+    background: var(--color-bg-overlay);
+}
+
+.delete-overlay {
+    z-index: 1100;
+}
+
+.admin-action-overlay {
+    z-index: 1200;
+}
+
+.auth-container,
+.delete-container,
+.admin-actions,
+.user-info,
+.admin-panel {
+    background: var(--color-bg);
+    color: var(--color-text);
+    border-radius: var(--radius);
+}
+
+.btn-tap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.btn-magic {
+    width: min(280px, 100%);
+    margin-top: 32px;
+    padding: 20px 32px;
+    border: none;
+    border-radius: 16px;
+    font-size: clamp(20px, 5vw, 28px);
+    font-weight: 600;
+    color: var(--color-text);
+    background: var(--color-accent-secondary);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+    cursor: pointer;
+}
+
+.btn-magic:hover {
+    background: var(--color-accent-primary);
+}
+
+.auth-container,
+.delete-container {
+    width: min(400px, 100%);
+    padding: var(--padding-l);
+    text-align: center;
+}
+
+.auth-tabs {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 16px;
+}
+
+.tab-btn,
+.auth-close,
+.auth-form button,
+.logout-btn,
+.admin-action-btn,
+.users-list-btn,
+.close-admin-actions,
+.change-users-login,
+.grant-admin,
+.delete-user-by-admin,
+.delete-buttons button {
+    width: 100%;
+    padding: var(--padding-s);
+    border: none;
+    border-radius: 6px;
+    color: var(--color-text);
+    cursor: pointer;
+}
+
+.tab-btn,
+.auth-close,
+.logout-btn,
+.close-admin-actions,
+.cancel-delete {
+    background: var(--color-accent-secondary);
+}
+
+.tab-btn {
+    flex: 1;
+}
+
+.tab-btn.active,
+.auth-form button,
+.admin-action-btn,
+.users-list-btn,
+.grant-admin,
+.change-users-login {
+    background: var(--color-accent-primary);
+}
+
+.auth-form {
+    display: none;
+}
+
+.auth-form.active {
+    display: block;
+}
+
+.auth-container input {
+    width: 100%;
+    margin: 8px 0;
+    padding: var(--padding-s);
+    border: none;
+    border-radius: 6px;
+}
+
+.auth-close {
+    margin-top: 12px;
+}
+
+.error-message {
+    min-height: 1.2em;
+    margin: 8px 0;
+    font-size: var(--font-size-sub);
+    color: #8b0000;
+}
+
+.user-info {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    width: min(520px, calc(100% - 32px));
+    margin: 48px auto;
+    padding: var(--padding-l);
+    text-align: center;
+}
+
+.user-content {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.user-info h2,
+.admin-panel h2,
+.auth-container h2,
+.delete-container h3,
+.admin-actions h3 {
+    margin: 0 0 16px;
+    font-size: var(--font-size-main);
+}
+
+.admin-panel {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    margin-top: 20px;
+    padding: 20px;
+    text-align: left;
+}
+
+.admin-panel p,
+.delete-container p {
+    margin: 0 0 16px;
+    font-size: var(--font-size-sub);
+}
+
+.delete-btn,
+.confirm-delete,
+.delete-user-by-admin {
+    background: var(--color-danger);
+    color: var(--color-text);
+}
+
+.delete-btn {
+    width: 100%;
+    max-width: 300px;
+    padding: var(--padding-s);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.delete-btn:hover,
+.confirm-delete:hover,
+.delete-user-by-admin:hover {
+    background: var(--color-danger-hover);
+}
+
+.delete-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.admin-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 16px;
+    width: min(720px, 100%);
+    padding: var(--padding-l);
+}
+
+.mini-admin-action,
+.user-option {
+    flex: 1 1 240px;
+    min-width: 0;
+}
+
+.mini-admin-action {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.users-list-wrapper {
+    max-height: 0;
+    overflow: hidden;
+    margin: 10px 0;
+    padding: 0 8px;
+    background: var(--color-accent-secondary);
+    border-radius: 8px;
+}
+
+.users-list-wrapper.open {
+    max-height: 240px;
+    overflow-y: auto;
+    padding: 8px;
+}
+
+.users-list {
+    color: var(--color-text);
+    text-align: left;
+}
+
+.user-btn {
+    display: block;
+    width: 100%;
+    margin: 4px 0;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background: transparent;
+    color: var(--color-text);
+    text-align: left;
+    cursor: pointer;
+}
+
+.user-btn:hover {
+    background: var(--color-hover);
+    color: var(--color-text-on-dark);
+}
+
+.user-option {
+    display: none;
+    flex-direction: column;
+    gap: 10px;
+    padding: 16px;
+    background: var(--color-accent-secondary);
+    border-radius: 8px;
+}
+
+.close-admin-actions {
+    margin-top: 8px;
+}
+
+@media (max-width: 768px) {
+    .user-info {
+        margin: 24px auto;
+        padding: 20px;
+    }
+
+    .admin-actions,
+    .auth-container,
+    .delete-container {
+        padding: 20px;
+    }
+
+    .user-info h2,
+    .admin-panel h2,
+    .auth-container h2 {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .btn-tap {
+        padding: 24px 16px;
+    }
+
+    .delete-buttons {
+        flex-direction: column;
+    }
+
+    .admin-actions {
+        padding: 16px;
+    }
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Колобок</title>
+    <link rel="stylesheet" href="style/css/style.css">
+    <script src="script/js/script.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <h1>Колобок</h1>
+            <a class="order" href="tel:+71234567890">Заказать</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="about col">
+            <h2>О нас</h2>
+            <p>Блины с начинкой и горячие напитки. Свежее тесто, без витрины на неделю вперёд.</p>
+        </section>
+
+        <section class="menu">
+            <div class="col">
+                <h2>Меню</h2>
+                <div class="tabs">
+                    <button type="button" class="active" data-tab="pancakes">Блины</button>
+                    <button type="button" data-tab="drinks">Напитки</button>
+                    <button type="button" data-tab="desserts">Десерты</button>
+                </div>
+                <ul class="pancakes active" id="pancakes">
+                    <li><span>Блин с мясом</span><span>300 руб.</span></li>
+                    <li><span>Блин с сыром</span><span>250 руб.</span></li>
+                    <li><span>Блин с ягодами</span><span>200 руб.</span></li>
+                    <li><span>Блин с шоколадом</span><span>250 руб.</span></li>
+                </ul>
+                <ul class="drinks" id="drinks">
+                    <li><span>Чай</span><span>100 руб.</span></li>
+                    <li><span>Кофе</span><span>150 руб.</span></li>
+                    <li><span>Сок</span><span>120 руб.</span></li>
+                </ul>
+                <ul class="desserts" id="desserts">
+                    <li><span>Мороженое</span><span>200 руб.</span></li>
+                    <li><span>Пирожное</span><span>180 руб.</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="contact col">
+            <h2>Контакты</h2>
+            <p>Телефон: <a href="tel:+71234567890">+7 (123) 456-78-90</a></p>
+            <p>Почта: <a href="mailto:aboba123@gmail.com">aboba123@gmail.com</a></p>
+            <p>Адрес: ул. Примерная, 1</p>
+            <p><a href="https://yandex.ru/maps/?text=ул.+Примерная,+1">На карте</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Колобок</p>
+    </footer>
+</body>
+</html>
