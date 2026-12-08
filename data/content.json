@@ -1,5 +1,12 @@
 {
   "site": {
+    "contacts": {
+      "mail": "maximcyposhov5@mail.ru",
+      "telegram": "https://t.me/Strongpool",
+      "telegramLabel": "Strongpool",
+      "github": "https://github.com/Strongpool",
+      "githubLabel": "Strongpool"
+    },
     "name": "Max",
     "tagline": {
       "ru": "SUBJECT FILE // CLASSIFIED",
@@ -52,18 +59,12 @@
     "footer": {
       "ru": "© 2026 Портфолио Max. Все права защищены.",
       "en": "© 2026 Max Portfolio. All rights reserved."
-    },
-    "contacts": {
-      "mail": "maximcyposhov5@mail.ru",
-      "telegram": "https://t.me/Strongpool",
-      "telegramLabel": "Strongpool",
-      "github": "https://github.com/Strongpool",
-      "githubLabel": "Strongpool"
     }
   },
   "categories": [
     {
       "id": "landing",
+      "order": 1,
       "title": {
         "ru": "Лендинг",
         "en": "Landing"
@@ -72,7 +73,6 @@
         "ru": "Одностраничники: тема, адаптив, простая интерактивность.",
         "en": "One-pagers: theme toggle, responsive layout, light interactivity."
       },
-      "order": 1,
       "projects": [
         {
           "id": "darkpulse",
@@ -141,6 +141,7 @@
     },
     {
       "id": "catalog",
+      "order": 2,
       "title": {
         "ru": "Каталог",
         "en": "Catalog"
@@ -149,7 +150,6 @@
         "ru": "Списки, поиск, API и работа с данными.",
         "en": "Lists, search, API and data handling."
       },
-      "order": 2,
       "projects": [
         {
           "id": "catalog-v1",
@@ -179,7 +179,7 @@
             "en": "Catalog evolution: Express + better-sqlite3, validation, views. Run with Node — code on GitHub."
           },
           "github": "https://github.com/Strongpool/Catalog-DB",
-          "iframe": "",
+          "iframe": "https://youtu.be/xJQB9OEQab4",
           "gallery": [
             "assets/gallery/catalog-db-1.png",
             "assets/gallery/catalog-db-2.png"
@@ -189,6 +189,7 @@
     },
     {
       "id": "auth",
+      "order": 3,
       "title": {
         "ru": "Авторизация",
         "en": "Authorization"
@@ -197,7 +198,6 @@
         "ru": "От макета формы до реального бэкенда с JWT.",
         "en": "From form mockups to a real JWT backend."
       },
-      "order": 3,
       "projects": [
         {
           "id": "maket-auth",
@@ -240,8 +240,7 @@
           "github": "https://github.com/Strongpool/authorization-maket",
           "iframe": "https://www.youtube.com/embed/Sy5_spOy39U",
           "gallery": [
-            "assets/gallery/auth-1.png",
-            "assets/gallery/auth-2.png"
+            "assets/gallery/auth-1.png"
           ]
         }
       ]
