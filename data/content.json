@@ -164,7 +164,8 @@
           "github": "https://github.com/Strongpool/Catalog-maket",
           "iframe": "https://www.youtube.com/embed/HZFa4tOT5Ks",
           "gallery": [
-            "assets/gallery/catalog-1.png"
+            "assets/gallery/catalog-1.png",
+            "assets/gallery/catalog-api-1.png"
           ]
         },
         {
@@ -178,9 +179,8 @@
             "en": "Catalog evolution: Express + better-sqlite3, validation, views. Run with Node — code on GitHub."
           },
           "github": "https://github.com/Strongpool/Catalog-DB",
-          "iframe": "",
+          "iframe": "https://www.youtube.com/embed/xJQB9OEQab4",
           "gallery": [
-            "assets/gallery/catalog-api-1.png",
             "assets/gallery/catalog-db-1.png",
             "assets/gallery/catalog-db-2.png"
           ]
@@ -240,7 +240,8 @@
           "github": "https://github.com/Strongpool/authorization-maket",
           "iframe": "https://www.youtube.com/embed/Sy5_spOy39U",
           "gallery": [
-            "assets/gallery/auth-1.png"
+            "assets/gallery/auth-1.png",
+            "assets/gallery/auth-2.png"
           ]
         }
       ]
