@@ -1,103 +1,197 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SMTH01 Main Page</title>
+    <title>SMTH — витрина сборки</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23000080'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-size='14' font-family='sans-serif' fill='%2300ffff'%3ES%3C/text%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Manrope:wght@400;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/Main.css">
     <script src="js/Script.js" defer></script>
 </head>
-<body class="fontMain">
+<body>
+  <header class="header" id="main-header">
+    <button class="menu-btn icon-btn" type="button" aria-label="Меню" aria-expanded="false" aria-controls="sidebar">
+      <img src="Pic/mainIcons/iconMenu.svg" alt="">
+    </button>
+
+    <button class="logo-btn" type="button">SMTH</button>
+
+    <button class="auth-btn icon-btn" type="button" aria-label="Войти">
+      <img src="Pic/mainIcons/iconAuth.svg" alt="">
+    </button>
+  </header>
+
   <main>
+    <section class="gallery-section" id="gallery" aria-labelledby="gallery-title">
+      <h1 id="gallery-title" class="page-title">Экраны сборки</h1>
 
-    <header class="header" id="main-header">
-        <button class="menu-btn header-icon" type="button">
-          <img src="Pic/mainIcons/iconMenu.svg" alt="Меню">
-        </button>
+      <div class="gallery" tabindex="0" aria-label="Галерея кадров. Стрелки влево и вправо листают.">
+        <figure class="frame">
+          <div class="frame-bezel">
+            <div class="frame-screen">
+              <img src="Pic/screens/map.svg" alt="">
+            </div>
+            <span class="home-mark" aria-hidden="true"></span>
+          </div>
+          <figcaption><span class="frame-num">01</span>Карта</figcaption>
+        </figure>
 
-        <button class="logo-btn header-logo" type="button">
-          <img src="Pic/mainIcons/iconLogo.svg" alt="Логотип">
-        </button>
+        <figure class="frame">
+          <div class="frame-bezel">
+            <div class="frame-screen">
+              <img src="Pic/screens/events.svg" alt="">
+            </div>
+            <span class="home-mark" aria-hidden="true"></span>
+          </div>
+          <figcaption><span class="frame-num">02</span>События</figcaption>
+        </figure>
 
-        <button class="auth-btn header-icon" type="button">
-          <img src="Pic/mainIcons/iconAuth.svg" alt="Войти">
-        </button>
-    </header>
+        <figure class="frame">
+          <div class="frame-bezel">
+            <div class="frame-screen">
+              <img src="Pic/screens/site.svg" alt="">
+            </div>
+            <span class="home-mark" aria-hidden="true"></span>
+          </div>
+          <figcaption><span class="frame-num">03</span>Сайт</figcaption>
+        </figure>
 
-    <section class="gallery-wrapper" id="gallery">
-      <div class="gallery">
-      <img src="Pic/img-placeholder.png" alt="Изображение галереи">
-            <img src="Pic/img-placeholder.png" alt="Изображение галереи">
-            <img src="Pic/img-placeholder.png" alt="Изображение галереи">
-            <img src="Pic/img-placeholder.png" alt="Изображение галереи">
-            <img src="Pic/img-placeholder.png" alt="Изображение галереи">
+        <figure class="frame">
+          <div class="frame-bezel">
+            <div class="frame-screen">
+              <img src="Pic/screens/gallery.svg" alt="">
+            </div>
+            <span class="home-mark" aria-hidden="true"></span>
+          </div>
+          <figcaption><span class="frame-num">04</span>Галерея</figcaption>
+        </figure>
+
+        <figure class="frame">
+          <div class="frame-bezel">
+            <div class="frame-screen">
+              <img src="Pic/screens/auth.svg" alt="">
+            </div>
+            <span class="home-mark" aria-hidden="true"></span>
+          </div>
+          <figcaption><span class="frame-num">05</span>Вход</figcaption>
+        </figure>
+      </div>
+
+      <div class="gallery-dots">
+        <button class="dot is-active" type="button" aria-label="Показать кадр 1: Карта" aria-current="true"></button>
+        <button class="dot" type="button" aria-label="Показать кадр 2: События"></button>
+        <button class="dot" type="button" aria-label="Показать кадр 3: Сайт"></button>
+        <button class="dot" type="button" aria-label="Показать кадр 4: Галерея"></button>
+        <button class="dot" type="button" aria-label="Показать кадр 5: Вход"></button>
       </div>
     </section>
 
-    <section class="description" id="description">
-      <p class="fontMain">
-        description placeholder description placeholder description placeholder
-        description placeholder description placeholder description placeholder
-        description placeholder description placeholder description placeholder
-        description placeholder description placeholder description placeholder
-      </p>
+    <section class="device description" id="description" aria-labelledby="description-title">
+      <div class="device-bezel">
+        <div class="device-screen">
+          <h2 id="description-title">О странице</h2>
+          <p>SMTH — личная витрина одной сборки. Здесь кадры экранов, короткое описание и журнал дней: что появилось и в каком порядке.</p>
+        </div>
+        <span class="home-mark" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    <section class="device devlog" id="devlog" aria-labelledby="devlog-title">
+      <div class="device-bezel">
+        <div class="device-screen">
+          <h2 id="devlog-title">Девлог</h2>
+          <p class="device-lead">Три дня, с которых началась страница.</p>
+          <button class="devlog-btn" type="button" aria-expanded="false" aria-controls="devlog-content">
+            Развернуть девлог
+          </button>
+          <div class="devlog-content" id="devlog-content" inert aria-hidden="true">
+            <div class="devlog-inner">
+              <div class="devlog-entries">
+                <article class="devlog-entry">
+                  <p class="devlog-day">День 1</p>
+                  <h3>Карта</h3>
+                  <p>Собрал поле и первые точки. Фон остался циановым, корпуса — серыми.</p>
+                </article>
+                <article class="devlog-entry">
+                  <p class="devlog-day">День 2</p>
+                  <h3>События</h3>
+                  <p>Поставил отметки на экранах: что открывается, что листается и что просто стоит.</p>
+                </article>
+                <article class="devlog-entry">
+                  <p class="devlog-day">День 3</p>
+                  <h3>Сайт</h3>
+                  <p>Свёл кадры, описание и журнал на одну страницу. Вход пока макет, без сервера.</p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+        <span class="home-mark" aria-hidden="true"></span>
+      </div>
     </section>
   </main>
 
-  <section class="devlog" id="devlog">
-    <button class="devlog-btn fontMain">
-      📓 Развернуть девлог
-    </button>
-
-    <div class="devlog-content">
-      <p>День 1: Сделал карту</p>
-      <p>День 2: Добавил события</p>
-      <p>День 3: Начал сайт</p>
-    </div>
-  </section>
-
-  <section class="sidebar" id="sidebar">
-    <button class="close-btn" type="button">✕</button>
+  <aside class="sidebar" id="sidebar" inert aria-label="Меню">
+    <button class="close-btn" type="button" aria-label="Закрыть меню">✕</button>
     <nav class="sidebar-nav">
       <a href="#main-header">Главная</a>
       <a href="#gallery">Галерея</a>
       <a href="#description">Описание</a>
       <a href="#devlog">Девлог</a>
-      <button class="auth-btn fontMain">Войти/Регистрация</button>
+      <button class="auth-btn" type="button">Войти</button>
     </nav>
-  </section>
-  <!-- Overlay (закрывает меню при клике вне) -->
+  </aside>
   <div class="sidebar-overlay" id="overlay"></div>
 
-  <section class="auth-modal">
-    <div class="auth-container">
-      <div class="auth-tabs">
-        <button class="tab-btn active" data-tab="login">Войти</button>
-        <button class="tab-btn" data-tab="register">Регистрация</button>
+  <div class="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+    <div class="auth-bezel">
+      <button class="auth-x" type="button" aria-label="Закрыть">✕</button>
+      <div class="auth-screen">
+        <h2 id="auth-title" class="visually-hidden">Вход</h2>
+        <div class="auth-tabs">
+          <button class="tab-btn active" type="button" data-tab="login">Войти</button>
+          <button class="tab-btn" type="button" data-tab="register">Регистрация</button>
+        </div>
+
+        <form id="login-form" class="auth-form active">
+          <label class="field">
+            <span>Email</span>
+            <input type="email" name="email" autocomplete="email" required>
+          </label>
+          <label class="field">
+            <span>Пароль</span>
+            <input type="password" name="password" autocomplete="current-password" required>
+          </label>
+          <button class="auth-submit" type="submit">Войти</button>
+        </form>
+
+        <form id="register-form" class="auth-form">
+          <label class="field">
+            <span>Никнейм</span>
+            <input type="text" name="nickname" autocomplete="username" required>
+          </label>
+          <label class="field">
+            <span>Email</span>
+            <input type="email" name="email" autocomplete="email" required>
+          </label>
+          <label class="field">
+            <span>Пароль</span>
+            <input type="password" name="password" autocomplete="new-password" required>
+          </label>
+          <label class="field">
+            <span>Пароль ещё раз</span>
+            <input type="password" name="password-repeat" autocomplete="new-password" required>
+          </label>
+          <button class="auth-submit" type="submit">Зарегистрироваться</button>
+        </form>
+
+        <p class="auth-note" hidden></p>
+        <button class="auth-close" type="button">Продолжить без регистрации</button>
       </div>
-
-      <!-- Форма логина -->
-      <form id="login-form" class="auth-form active">
-        <h2>Вход</h2>
-        <input type="email" placeholder="Email" required>
-        <input type="password" placeholder="Пароль" required>
-        <button type="submit">Войти</button>
-      </form>
-
-      <!-- Форма регистрации -->
-      <form id="register-form" class="auth-form">
-        <h2>Регистрация</h2>
-        <input type="text" placeholder="Никнейм" required>
-        <input type="email" placeholder="Email" required>
-        <input type="password" placeholder="Пароль" required>
-        <input type="password" placeholder="Повтори пароль" required>
-        <button type="submit">Зарегистрироваться</button>
-      </form>
-      <button class="auth-close">Продолжить без регистрации</button>
     </div>
-  </section>
+  </div>
 </body>
 </html>

@@ -1,583 +1,645 @@
-html{
-  /* 1. Позиционирование и отображение */
-  /* 2. Блоковая модель */
-  /* 3. Типографика */
-  /* 4. Визуальное оформление */
-  /* 5. Трансформации и анимации */
-  /* 6. Прочее */
-  overflow-y: scroll;
-  scrollbar-width: none;
-  -ms-overflow-style: none;
+:root {
+  --cyan: #00ffff;
+  --ink: #000080;
+  --bezel: #999999;
+  --home: #24221c;
+  --paper: #ffffff;
+  --wash: rgba(0, 0, 80, 0.55);
+  --shadow: 6px 6px 0 var(--ink);
+  --radius-device: 40px;
+  --radius-screen: 28px;
+  --radius-frame: 32px;
+  --header-h: 76px;
+  --frame-w: min(420px, 78vw);
 }
 
-:root{
-  --color-bg: rgb(100, 115, 251);
-  --color-bg-overlay: rgba(0,0,0, 0.5);
-
-  --color-text: rgb(0, 64, 61);
-  --color-text-secondary: rgb(1, 53, 112);
-  --color-text-shadow: rgb(255, 255, 255);
-
-  --color-surface: rgb(41, 0, 248);
-  --color-accent-primory: rgb(101, 179, 253);
-  --color-accent-secondary: rgb(120, 228, 255);
-  --color-hover: rgb(29, 0, 173);
-  --color-border: white;
-
-  --margin-main: 0 auto;
-  --margin-sub: 40px auto;
-  --margin-sub-sec: 10px auto;
-
-  --padding-s: 12px;
-  --padding-m: 0 16px;
-  --padding-l: 32px;
-
-  --padding-zero: 0;
-  --padding-sidebar: 80px 20px 20px;
-  --padding-mobile-s: 8px 12px;
-  --padding-mobile-m: 0 10px;
-  --padding-mobile-l: 0 16px;
-  --padding-form-mobile: 10px;
-  --padding-auth-mobile: 24px;
-  --padding-auth-mobile-small: 20px 16px;
-
-  --font-size-main: 24px;
-  --font-size-sub: 16px;
-}
-
-/*Fonts*/
-
-.fontMain {
-  /* 3. Типографика */
-  font-family: 'Bungee', cursive;
-  font-size: var(--font-size-main);
-  color: var(--color-text);
-  text-shadow: -0.5px -0.5px 0 var(--color-text-shadow);
-}
-
-body {
-  /* 1. Позиционирование и отображение */
-  position: relative;
-
-  /* 2. Блоковая модель */
-  min-height: 100vh;
-
-  /* 4. Визуальное оформление */
-  background-image: url("../Pic/Back/bgBack.svg");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-attachment: fixed;
-}
-
-/*Header*/
-
-.header {
-  /* 1. Позиционирование и отображение */
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-
-  /* 2. Блоковая модель */
-  max-width: 1400px;
-  margin: var(--margin-main);
-  padding: var(--padding-s);
-}
-
-.header-icon {
-  /* 1. Позиционирование и отображение */
-  /* 2. Блоковая модель */
-  padding: var(--padding-zero);
-
-  /* 4. Визуальное оформление */
-  background-color: transparent;
-  border: none;
-
-  /* 6. Прочее */
-  cursor: pointer;
-  line-height: 0;
-}
-
-.header-logo{
-  /* 4. Визуальное оформление */
-  background: transparent;
-  border: none;
-
-  /* 6. Прочее */
-  cursor: pointer;
-}
-
-.header-logo img {
-  /* 1. Позиционирование и отображение */
-  display: block;
-
-  /* 2. Блоковая модель */
-  width: 250px;
-  height: auto;
-}
-
-/*Gallery scroll*/
-
-.gallery-wrapper {
-  /* 1. Позиционирование и отображение */
-  align-items: center;
-
-  /* 2. Блоковая модель */
-  width: 100%;
-  max-width: 1200px;
+*,
+*::before,
+*::after {
   box-sizing: border-box;
-  margin: var(--margin-main);
 }
 
-.gallery {
-  /* 1. Позиционирование и отображение */
-  display: flex;
-  overflow-x: scroll;
-  overflow-y: hidden;
-
-  /* 2. Блоковая модель */
-  width: 100%;
-  max-width: 100%;
-  gap: 24px;
-  margin: var(--margin-sub);
-
-  /* 6. Прочее */
+html {
+  background: var(--cyan);
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  scroll-padding-top: 120px;
   scrollbar-width: none;
-  -ms-overflow-style: none;
-  overscroll-behavior-x: contain;
-  touch-action: pan-x;
 }
 
-
-.gallery::-webkit-scrollbar {
-  /* 6. Прочее */
+html::-webkit-scrollbar {
   display: none;
 }
 
-.gallery img {
-  /* 1. Позиционирование и отображение */
-  flex: 0 0 auto;
-
-  /* 2. Блоковая модель */
-  width: 90vw;
-  max-width: 450px;
-  height: auto;
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--cyan) url("../Pic/Back/bgBack.svg") center / cover no-repeat fixed;
+  color: var(--ink);
+  font-family: "Manrope", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.5;
 }
 
-/*Description*/
-
-.description{
-  /* 2. Блоковая модель */
-  margin: var(--margin-sub);
-
-  /* 3. Типографика */
-  text-align: center;
+body.is-locked {
+  overflow: hidden;
 }
 
-/*Devlog*/
-
-.devlog {
-  /* 2. Блоковая модель */
-  max-width: 800px;
-  margin: var(--margin-sub);
+::selection {
+  background: var(--ink);
+  color: var(--cyan);
 }
 
-.devlog-btn {
-  /* 1. Позиционирование и отображение */
-  /* 2. Блоковая модель */
-  width: 100%;
-  padding: var(--padding-s);
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
 
-  /* 4. Визуальное оформление */
-  background: var(--color-surface);
-  border: none;
-
-  /* 6. Прочее */
+button {
   cursor: pointer;
 }
 
-.devlog-btn:hover {
-  /* 4. Визуальное оформление */
-  background: var(--color-hover);
+img {
+  display: block;
+  max-width: 100%;
 }
 
-/* Сам девлог */
-.devlog-content {
-  /* 1. Позиционирование и отображение */
-  /* 2. Блоковая модель */
-  max-height: 0;
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
   overflow: hidden;
-  padding: var(--padding-m);
-
-  /* 4. Визуальное оформление */
-  background: var(--color-surface);
-  opacity: 70%;
-
-  /* 5. Трансформации и анимации */
-  transition: max-height 0.1s ease;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
 
-/* Когда открыт */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  display: grid;
+  grid-template-columns: 44px 1fr 44px;
+  align-items: center;
+  height: var(--header-h);
+  padding: 0 16px;
+  background: var(--bezel);
+  border-bottom: 4px solid var(--ink);
+}
+
+.icon-btn {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: none;
+  border-radius: 12px;
+  background: transparent;
+}
+
+.icon-btn img {
+  width: 28px;
+  height: 28px;
+}
+
+.icon-btn:hover {
+  background: var(--cyan);
+}
+
+.logo-btn {
+  justify-self: center;
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--ink);
+  font-family: "Bungee", sans-serif;
+  font-size: 34px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  text-shadow: 3px 3px 0 var(--cyan);
+}
+
+.page-title {
+  width: min(100% - 32px, 12em);
+  margin: 40px auto 22px;
+  color: var(--ink);
+  font-size: clamp(36px, 6vw, 64px);
+  font-weight: 800;
+  line-height: 0.95;
+  letter-spacing: -0.04em;
+  text-align: center;
+  text-shadow: 4px 4px 0 var(--paper);
+}
+
+.gallery {
+  --frame-w: min(420px, 78vw);
+  display: flex;
+  gap: 28px;
+  width: 100%;
+  padding: 8px max(24px, calc((100% - var(--frame-w)) / 2)) 12px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+}
+
+.gallery::-webkit-scrollbar {
+  display: none;
+}
+
+.frame {
+  flex: 0 0 var(--frame-w);
+  margin: 0;
+}
+
+.frame-bezel,
+.device-bezel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  background: var(--bezel);
+  box-shadow: var(--shadow);
+}
+
+.frame-bezel {
+  border-radius: var(--radius-frame);
+  padding: 14px 14px 12px;
+}
+
+.frame-screen {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-radius: 18px;
+  background: var(--cyan);
+}
+
+.frame-screen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.frame figcaption {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.frame-num {
+  display: inline-grid;
+  place-items: center;
+  min-width: 28px;
+  height: 28px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--cyan);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.home-mark {
+  width: 42px;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--home);
+}
+
+.gallery-dots {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+  margin: 6px 0 8px;
+}
+
+.dot {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: none;
+  border-radius: 999px;
+  background: transparent;
+}
+
+.dot::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  box-sizing: border-box;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background: transparent;
+  transition: width 0.2s ease, background-color 0.2s ease;
+}
+
+.dot.is-active::before {
+  width: 26px;
+  background: var(--ink);
+}
+
+.device {
+  width: min(680px, calc(100% - 32px));
+  margin: 36px auto;
+}
+
+.device-bezel {
+  border-radius: var(--radius-device);
+  padding: 16px 16px 12px;
+}
+
+.device-screen {
+  width: 100%;
+  padding: 26px 26px 22px;
+  border-radius: var(--radius-screen);
+  background: var(--cyan);
+}
+
+.device-screen h2 {
+  margin: 0 0 8px;
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+.device-screen > p,
+.device-lead {
+  margin: 0;
+}
+
+.device-lead {
+  margin-bottom: 16px;
+}
+
+.devlog-btn,
+.auth-submit,
+.tab-btn {
+  border: 3px solid var(--ink);
+  font-weight: 800;
+}
+
+.devlog-btn,
+.auth-submit {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: var(--ink);
+  color: var(--cyan);
+}
+
+.devlog-btn:hover,
+.auth-submit:hover,
+.sidebar-nav .auth-btn:hover {
+  background: var(--cyan);
+  color: var(--ink);
+}
+
+.devlog-content {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.35s ease;
+}
+
 .devlog-content.open {
-  /* 2. Блоковая модель */
-  max-height: 500px;
-  padding: var(--padding-m);
+  grid-template-rows: 1fr;
 }
 
-/* Sidebar */
+.devlog-inner {
+  overflow: hidden;
+}
+
+.devlog-entries {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-top: 16px;
+}
+
+.devlog-entry + .devlog-entry {
+  padding-top: 14px;
+  border-top: 2px solid var(--ink);
+}
+
+.devlog-day {
+  margin: 0 0 2px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.devlog-entry h3 {
+  margin: 0 0 4px;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.devlog-entry p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.45;
+}
+
+main {
+  padding-bottom: 72px;
+}
+
+#gallery,
+#description,
+#devlog,
+#main-header {
+  scroll-margin-top: calc(var(--header-h) + 12px);
+}
 
 .sidebar {
-  /* 1. Позиционирование и отображение */
   position: fixed;
   top: 0;
-  left: -300px;
+  left: 0;
   z-index: 1000;
-
-  /* 2. Блоковая модель */
-  width: 300px;
-  height: 100vh;
-
-  /* 4. Визуальное оформление */
-  background: var(--color-bg);
-  color: var(--color-text);
-  box-shadow: 2px 0 15px var(--color-border);
-
-  /* 5. Трансформации и анимации */
-  transition: left 0.3s ease-in-out;
+  width: min(300px, 86vw);
+  height: 100%;
+  background: var(--bezel);
+  box-shadow: 8px 0 0 var(--ink);
+  transform: translateX(calc(-100% - 12px));
+  transition: transform 0.3s ease;
 }
 
 .sidebar.open {
-  /* 1. Позиционирование и отображение */
-  left: 0;
+  transform: none;
 }
 
-.sidebar-nav {
-  /* 1. Позиционирование и отображение */
-  display: flex;
-  flex-direction: column;
-
-  /* 2. Блоковая модель */
-  padding: var(--padding-sidebar);
-  gap: 20px;
-}
-
-.sidebar-nav a {
-  /* 2. Блоковая модель */
-  padding: var(--padding-s);
-  border-bottom: 1px solid var(--color-border);
-
-  /* 3. Типографика */
-  font-size: var(--font-size-sub);
-  text-decoration: none;
-}
-
-.sidebar-nav button{
-  /* 1. Позиционирование и отображение */
-  margin-right: auto;
-
-  /* 2. Блоковая модель */
-  padding: var(--padding-s);
+.close-btn,
+.auth-x {
+  width: 40px;
+  height: 40px;
+  padding: 0;
   border: none;
-  border-bottom: 1px solid var(--color-border);
-
-  /* 3. Типографика */
-  font-size: var(--font-size-sub);
-  color: var(--color-text-secondary);
-  text-decoration: none;
-
-  /* 4. Визуальное оформление */
-  background-color: transparent;
-
-  /* 6. Прочее */
-  cursor: pointer;
+  border-radius: 12px;
+  background: transparent;
+  color: var(--ink);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1;
 }
 
-.sidebar-nav a:hover {
-  /* 3. Типографика */
-  color: var(--color-hover);
-}
-
-.sidebar-nav button:hover {
-  /* 3. Типографика */
-  color: var(--color-hover);
+.close-btn:hover,
+.auth-x:hover {
+  background: var(--cyan);
 }
 
 .close-btn {
-  /* 1. Позиционирование и отображение */
   position: absolute;
-  top: 20px;
-  right: 20px;
+  top: 14px;
+  right: 14px;
+}
 
-  /* 3. Типографика */
-  font-size: var(--font-size-main);
-  color: var(--color-accent-primory);
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  height: 100%;
+  padding: 72px 20px 24px;
+}
 
-  /* 4. Визуальное оформление */
-  background: none;
-  border: none;
+.sidebar-nav a,
+.sidebar-nav .auth-btn {
+  padding: 12px 14px;
+  border-radius: 14px;
+  color: var(--ink);
+  font-size: 18px;
+  font-weight: 700;
+  text-align: left;
+  text-decoration: none;
+}
 
-  /* 6. Прочее */
-  cursor: pointer;
+.sidebar-nav a {
+  border-bottom: none;
+}
+
+.sidebar-nav a:hover {
+  background: var(--cyan);
+}
+
+.sidebar-nav .auth-btn {
+  width: 100%;
+  margin-top: auto;
+  border: 3px solid var(--ink);
+  background: var(--ink);
+  color: var(--cyan);
+  text-align: center;
 }
 
 .sidebar-overlay {
-  /* 1. Позиционирование и отображение */
   position: fixed;
   inset: 0;
-  z-index: 999;
-
-  /* 4. Визуальное оформление */
-  background: var(--color-bg-overlay);
+  z-index: 900;
+  background: var(--wash);
   opacity: 0;
   visibility: hidden;
-
-  /* 5. Трансформации и анимации */
   transition: opacity 0.3s ease;
 }
 
 .sidebar-overlay.active {
-  /* 4. Визуальное оформление */
   opacity: 1;
   visibility: visible;
 }
 
-/*Autorization*/
-
-.auth-modal{
-  /* 1. Позиционирование и отображение */
+.auth-modal {
   position: fixed;
-  top: 0;
-  left: 0;
+  inset: 0;
+  z-index: 1100;
   display: none;
   align-items: center;
   justify-content: center;
-  z-index: 999;
-
-  /* 2. Блоковая модель */
-  width: 100vw;
-  height: 100vh;
-
-  /* 4. Визуальное оформление */
-  background: var(--color-bg-overlay);
+  padding: 24px 16px;
+  background: var(--wash);
 }
 
-/* ЛОГ/РЕГ */
-.auth-container {
-  /* 1. Позиционирование и отображение */
-  z-index: 1000;
-
-  /* 2. Блоковая модель */
-  max-width: 400px;
-  margin: var(--margin-sub);
-  padding: var(--padding-l);
-
-  /* 3. Типографика */
-  color: var(--color-text);
-  text-align: center;
-
-  /* 4. Визуальное оформление */
-  background: var(--color-bg);
-  border-radius: 12px;
+.auth-modal.open {
+  display: flex;
 }
 
-.auth-close{
-  /* 2. Блоковая модель */
-  width: 100%;
-  padding: var(--padding-s);
-  border: none;
-  border-radius: 6px;
+.auth-bezel {
+  position: relative;
+  width: min(420px, 100%);
+  padding: 52px 16px 14px;
+  border-radius: var(--radius-device);
+  background: var(--bezel);
+  box-shadow: var(--shadow);
+}
 
-  /* 3. Типографика */
-  color: var(--color-text);
+.auth-x {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+}
 
-  /* 4. Визуальное оформление */
-  background: var(--color-accent-secondary);
-
-  /* 6. Прочее */
-  cursor: pointer;
+.auth-screen {
+  padding: 22px 18px 16px;
+  border-radius: var(--radius-screen);
+  background: var(--cyan);
 }
 
 .auth-tabs {
-  /* 1. Позиционирование и отображение */
-  display: flex;
-
-  /* 2. Блоковая модель */
-  margin-bottom: 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 16px;
 }
 
 .tab-btn {
-  /* 1. Позиционирование и отображение */
-  flex: 1;
-
-  /* 2. Блоковая модель */
-  padding: var(--padding-s);
-  border: none;
-
-  /* 3. Типографика */
-  font-size: 16px;
-  color: var(--color-text);
-
-  /* 4. Визуальное оформление */
-  background: var(--color-accent-secondary);
-
-  /* 6. Прочее */
-  cursor: pointer;
+  padding: 10px 8px;
+  border-radius: 12px;
+  background: transparent;
+  color: var(--ink);
+  font-size: 15px;
 }
 
 .tab-btn.active {
-  /* 4. Визуальное оформление */
-  background: var(--color-accent-primory);
+  background: var(--ink);
+  color: var(--cyan);
 }
 
 .auth-form {
-  /* 1. Позиционирование и отображение */
   display: none;
 }
 
 .auth-form.active {
-  /* 1. Позиционирование и отображение */
-  display: block;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 }
 
-.auth-container input {
-  /* 2. Блоковая модель */
-  width: calc(100% - 24px);
-  padding: var(--padding-s);
-  margin: var(--margin-sub-sec);
-  border: none;
-  border-radius: 6px;
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 700;
+  text-align: left;
 }
 
-.auth-form button {
-  /* 2. Блоковая модель */
+.field input {
   width: 100%;
-  padding: var(--padding-s);
+  padding: 12px 14px;
+  border: 3px solid var(--ink);
+  border-radius: 12px;
+  background: var(--paper);
+  font-size: 16px;
+}
+
+.auth-note {
+  margin: 12px 0 0;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.auth-close {
+  width: 100%;
+  margin-top: 8px;
+  padding: 10px;
   border: none;
-  border-radius: 6px;
-
-  /* 3. Типографика */
-  color: var(--color-text);
-
-  /* 4. Визуальное оформление */
-  background: var(--color-accent-primory);
-
-  /* 6. Прочее */
-  cursor: pointer;
+  background: transparent;
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
-/* ===================== МЕДИЙКА ===================== */
-
-/* ---- 768px и ниже ---- */
 @media (max-width: 768px) {
-
-  /* Header */
-  .header {
-    padding: var(--padding-mobile-s);
-  }
-  .header-icon img {
-    width: 28px;
-    height: 28px;
-  }
-  .header-logo img {
-    width: 140px;
+  :root {
+    --header-h: 64px;
+    --radius-device: 32px;
+    --radius-screen: 22px;
   }
 
-  /* Gallery */
-  .gallery-wrapper {
-    padding: var(--padding-mobile-m);
-  }
-  .gallery {
-    gap: 16px;
-    padding: 10px 0;
-  }
-  .gallery img {
-    max-width: 280px;
-    width: 75vw;
+  body {
+    background-attachment: scroll;
+    background-size: 1400px auto;
+    background-position: top center;
   }
 
-  /* Description */
-  .description {
-    padding: var(--padding-mobile-l);
-  }
-  .description p {
-    font-size: 18px;
-    line-height: 1.4;
+  .logo-btn {
+    font-size: 26px;
   }
 
-  /* Devlog */
-  .devlog {
-    max-width: 100%;
-    padding: var(--padding-mobile-l);
-  }
-  .devlog-btn {
-    font-size: 18px;
-  }
-
-  /* Sidebar */
-  .sidebar {
-    width: 260px;
-  }
-
-  /* Auth Modal */
-  .auth-container {
-    width: 92%;
-    max-width: 360px;
-    padding: var(--padding-auth-mobile);
-    margin: 20px;
-  }
-  .auth-tabs {
-    margin-bottom: 16px;
-  }
-  .tab-btn {
-    padding: var(--padding-form-mobile);
-    font-size: 15px;
-  }
-  .auth-container input {
-    padding: var(--padding-form-mobile);
-    margin: 8px 0;
-  }
-  .auth-form button,
-  .auth-close {
-    padding: var(--padding-form-mobile);
-    font-size: 15px;
-  }
-}
-
-/* ---- 480px и ниже ---- */
-@media (max-width: 480px) {
-
-  /* Header */
-  .header-icon img {
+  .icon-btn img {
     width: 24px;
     height: 24px;
   }
-  .header-logo img {
-    width: 120px;
+
+  .page-title {
+    margin-top: 28px;
   }
 
-  /* Gallery */
-  .gallery img {
-    max-width: 240px;
+  .gallery {
+    gap: 16px;
   }
 
-  /* Description */
-  .description p {
+  .device-screen {
+    padding: 20px 18px 16px;
+  }
+
+  .device-screen h2 {
+    font-size: 24px;
+  }
+
+  .device-screen > p,
+  .devlog-entry p {
     font-size: 16px;
   }
+}
 
-  /* Devlog */
-  .devlog-btn {
-    font-size: 16px;
-    padding: 10px;
+@media (max-width: 480px) {
+  .logo-btn {
+    font-size: 22px;
+    text-shadow: 2px 2px 0 var(--cyan);
   }
 
-  /* Sidebar */
-  .sidebar {
-    width: 240px;
+  .gallery {
+    --frame-w: 86vw;
   }
 
-  /* Auth Modal */
-  .auth-container {
-    padding: var(--padding-auth-mobile-small);
+  .page-title {
+    text-shadow: 3px 3px 0 var(--paper);
+  }
+
+  .devlog-btn,
+  .auth-submit,
+  .tab-btn {
+    font-size: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
   }
 }
