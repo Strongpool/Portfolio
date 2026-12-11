@@ -86,7 +86,13 @@
           },
           "github": "https://github.com/Strongpool/Portfolio/tree/main/demos/darkpulse",
           "iframe": "demos/darkpulse/index.html",
-          "gallery": []
+          "gallery": [
+            "assets/gallery/landing1.png",
+            "assets/gallery/darkpulse_pc1.png",
+            "assets/gallery/darkpulse_pc2.png",
+            "assets/gallery/darkpulse_pc3.png",
+            "assets/gallery/darkpulse_pc4.png"
+          ]
         },
         {
           "id": "cafe",
@@ -101,8 +107,11 @@
           "github": "https://github.com/Strongpool/Portfolio/tree/main/demos/cafe",
           "iframe": "demos/cafe/index.html",
           "gallery": [
-            "assets/gallery/cafe-1.png",
-            "assets/gallery/cafe-2.png"
+            "assets/gallery/vizitka1.png",
+            "assets/gallery/blin_pc.png",
+            "assets/gallery/blin_pc2.png",
+            "assets/gallery/blin_pc3.png",
+            "assets/gallery/blin_mob.png"
           ]
         },
         {
@@ -118,9 +127,13 @@
           "github": "https://github.com/Strongpool/Portfolio/tree/main/demos/integration",
           "iframe": "demos/integration/index.html",
           "gallery": [
-            "assets/gallery/integration-1.png",
-            "assets/gallery/integration-2.png",
-            "assets/gallery/integration-3.png"
+            "assets/gallery/landing2.png",
+            "assets/gallery/integ_pc.png",
+            "assets/gallery/integ_pc2.png",
+            "assets/gallery/integ_pc3.png",
+            "assets/gallery/integ_mob1.png",
+            "assets/gallery/integ_mob2.png",
+            "assets/gallery/integ_mob3.png"
           ]
         },
         {
@@ -135,7 +148,13 @@
           },
           "github": "https://github.com/Strongpool/Portfolio/tree/main/demos/smth01",
           "iframe": "demos/smth01/index.html",
-          "gallery": []
+          "gallery": [
+            "assets/gallery/landing3.png",
+            "assets/gallery/smth_pc1.png",
+            "assets/gallery/smth_pc2.png",
+            "assets/gallery/smth_pc3.png",
+            "assets/gallery/smth_mob.png"
+          ]
         }
       ]
     },
@@ -164,8 +183,7 @@
           "github": "https://github.com/Strongpool/Catalog-maket",
           "iframe": "https://www.youtube.com/embed/HZFa4tOT5Ks",
           "gallery": [
-            "assets/gallery/catalog-1.png",
-            "assets/gallery/catalog-db-1.png"
+            "assets/gallery/catalog-1.png"
           ]
         },
         {
@@ -212,7 +230,10 @@
           },
           "github": "https://github.com/Strongpool/Portfolio/tree/main/demos/maket-auth",
           "iframe": "demos/maket-auth/index.html",
-          "gallery": []
+          "gallery": [
+            "assets/gallery/auth_pc1.png",
+            "assets/gallery/auth_pc2.png"
+          ]
         },
         {
           "id": "auth-local",
@@ -226,7 +247,10 @@
           },
           "github": "https://github.com/Strongpool/Portfolio/tree/main/demos/auth-local",
           "iframe": "demos/auth-local/index.html",
-          "gallery": []
+          "gallery": [
+            "assets/gallery/auth_pc1.png",
+            "assets/gallery/auth_pc2.png"
+          ]
         },
         {
           "id": "authorization",
